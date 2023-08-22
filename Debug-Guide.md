@@ -8,7 +8,7 @@ Next, please try searching existing issues for duplicates. It really helps us.
 In order for us to fix a bug, we need reliable and consistent steps that cause the bug every time.
 
 If something looks wrong, first make sure you are using the **latest Obsidian version** and that your installer is up-to-date. The app and installer versions don’t need to match, but they shouldn’t be too far apart.
-The installer update needs to be done manually: [https://obsidian.md/ 14](https://obsidian.md/).
+The installer update needs to be done manually: [https://obsidian.md/](https://obsidian.md/).
 
 If you are using a **community theme** or **community plugins**, make sure to **update** them as well:
 
@@ -24,7 +24,7 @@ Alternatively, in your own vault, or on mobile:
 
 - Switch to the default theme, toggle off any custom CSS snippets (`Settings > Appearance > CSS snippets`), and disable all other plugins (`Settings > Community plugins` > switch off everything except *Footnote Shortcut*) and **restart** Obsidian.
 
-If the **issue is gone**, you need to figure out which of the other extensions caused it. There is a community plugin that can help with it: [https://obsidian.md/plugins?id=obsidian-divide-and-conquer](https://obsidian.md/plugins?id=obsidian-divide-and-conquer)
+If the **issue is gone**, you need to figure out which of the other extensions caused it. There is a community plugin that can help with it: [Divide and Conquer](https://obsidian.md/plugins?id=obsidian-divide-and-conquer)
 
 When you find the source of the problem, you can report it on that plugin’s/theme’s GitHub page:
 
