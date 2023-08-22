@@ -1,7 +1,8 @@
 If you suspect that something is wrong with the *Footnote Shortcut* plugin, please go through the following steps first:
 
 # Search before posting
-Before opening a new issue, please try searching existing issues for duplicates. It really helps us.
+Before opening a new issue, look through the wiki.
+Next, please try searching existing issues for duplicates. It really helps us.
 
 # Troubleshoot Instructions
 In order for us to fix a bug, we need reliable and consistent steps that cause the bug every time.
