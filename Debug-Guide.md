@@ -32,6 +32,6 @@ When you find the source of the problem, you can report it on that plugin’s/th
 - For themes: `Settings > Appearance > Manage` Click on your theme, then the GitHub link and open an issue.
 
 # Open a new bug report following the template
-If the **issue still happens** open a new issue [here](https://github.com/MichaBrugger/obsidian-footnotes/issues) and follow the template. Thank you!
+If the **issue still happens** because of **this plugin**, open a new issue [here](https://github.com/MichaBrugger/obsidian-footnotes/issues) and follow the template. Thank you!
 
 - modified from Obsidian's [Debug Guide](https://forum.obsidian.md/t/about-the-bug-reports-category/24/11)
