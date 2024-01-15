@@ -20,6 +20,8 @@ In Obsidian (and other Markdown editors), the names of footnote markers and deta
 
 ---
 
+# Inline Footnotes
+
 Obsidian also lets you create *inline footnotes* by typing the following:
 
 ![image](https://github.com/MichaBrugger/obsidian-footnotes/assets/68677082/3e9774e9-94e6-491d-a3b3-9edfb48f3e0b)
