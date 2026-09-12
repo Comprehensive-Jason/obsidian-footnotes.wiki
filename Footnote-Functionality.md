@@ -2,7 +2,7 @@
 
 Footnotes provide additional information or references for a body of text. In Obsidian, a footnote has two parts: a footnote *reference* (the `[^1]` in your text) and a corresponding footnote *definition* (the `[^1]: ...` line that holds the footnote's text).
 
-<img width="1240" alt="footnote reference and definition" src="https://github.com/user-attachments/assets/0aa3eaff-c9b1-4ec8-9fdb-b94dfd1a7072" />
+<img width="600" alt="footnote reference and definition" src="https://github.com/user-attachments/assets/0aa3eaff-c9b1-4ec8-9fdb-b94dfd1a7072" />
 
 
 ---
