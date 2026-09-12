@@ -1,39 +1,43 @@
-# What are Footnotes in Obsidian?
+# What are footnotes in Obsidian?
 
-Footnotes are used to provide additional information or references in a body of text. In Obsidian, a footnote consists of the following parts: a footnote *marker* and a corresponding footnote *detail*.
+Footnotes provide additional information or references for a body of text. In Obsidian, a footnote has two parts: a footnote *reference* (the `[^1]` in your text) and a corresponding footnote *definition* (the `[^1]: ...` line that holds the footnote's text).
 
 <img src="https://github.com/MichaBrugger/obsidian-footnotes/assets/68677082/58945804-c427-4056-b6e0-8c4d7d420000" width="600"/>
 
 ---
-Marker names can be numbers or words, but they **can’t contain spaces or tabs**. 
+Footnote names can be numbers or words (`[^1]`, `[^smith2024]`, `[^注]`), but they **can't contain spaces, tabs, backticks, brackets, or `#`**: Obsidian can't render or find such footnotes, and the plugin refuses those characters.
 
-In Obsidian (and other Markdown editors), the names of footnote markers and details only specifies *which* markers correlate to *which* details. In Reading View, each footnote marker-detail pair will be numbered sequentially regardless of what you named it before.
+In Obsidian (and other Markdown editors), the name only says *which* reference belongs to *which* definition. In Reading view, every reference and its definition are numbered in order of appearance, whatever you named them.
 
-**Source Mode:** 
+**Source mode:**
 
 <img src="https://github.com/MichaBrugger/obsidian-footnotes/assets/68677082/ff13c3f8-cb87-4a3e-840f-bc9295ee9ac7g" width="600" /><br>
 
 
-**Reading View:** 
+**Reading view:**
 
 <img src="https://github.com/MichaBrugger/obsidian-footnotes/assets/68677082/2c39ebc5-3e16-480b-b523-4b082a5c1157" width="600" /><br>
 
 ---
 
-# Inline Footnotes
+# Inline footnotes
 
 Obsidian also lets you create *inline footnotes* by typing the following:
 
 ![image](https://github.com/MichaBrugger/obsidian-footnotes/assets/68677082/3e9774e9-94e6-491d-a3b3-9edfb48f3e0b)
 
 Inline footnotes can contain spaces.
-In Reading View, these are moved to the bottom of the page alongside the other footnotes.
+In Reading view, they are gathered at the bottom of the page alongside the other footnotes.
 
 ![image](https://github.com/MichaBrugger/obsidian-footnotes/assets/68677082/2790e581-726f-401d-9541-c92ae2b62cbf)
 
-This plugin does not have commands for interacting with inline footnotes. Because of their inline nature, [it actually takes less time to enter them directly rather than making a special hotkey just for it](https://forum.obsidian.md/t/footnote-shortcut/8872/79?u=compj).
+The plugin's **Insert inline footnote** and **Insert inline footnote from clipboard** commands write them for you, and a second press of the inline hotkey hops the cursor out past the closing bracket. See the [README](https://github.com/MichaBrugger/obsidian-footnotes#inline-footnotes).
 
-# More Info About Footnotes
+# Where the plugin won't create a footnote
+
+A footnote reference inside code, math, a comment, the frontmatter, or another footnote's definition would not be a footnote to Obsidian, so the plugin refuses there and tells you why. A `[^1]:` line typed directly under a paragraph, with no blank line above it, is plain text to Obsidian too; the plugin's linter inserts the missing blank line (the **Fix definitions hidden by a missing blank line** rule) or alerts you about it.
+
+# More info about footnotes
 
 - [Obsidian Help on Footnotes](https://help.obsidian.md/Editing+and+formatting/Basic+formatting+syntax#Footnotes)
 - [Markdown Guide on Footnotes](https://www.markdownguide.org/extended-syntax/#footnotes)
