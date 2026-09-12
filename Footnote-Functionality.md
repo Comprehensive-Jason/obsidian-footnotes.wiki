@@ -2,7 +2,8 @@
 
 Footnotes provide additional information or references for a body of text. In Obsidian, a footnote has two parts: a footnote *reference* (the `[^1]` in your text) and a corresponding footnote *definition* (the `[^1]: ...` line that holds the footnote's text).
 
-<img src="https://github.com/MichaBrugger/obsidian-footnotes/assets/68677082/58945804-c427-4056-b6e0-8c4d7d420000" width="600"/>
+<img width="1240" alt="footnote reference and definition" src="https://github.com/user-attachments/assets/0aa3eaff-c9b1-4ec8-9fdb-b94dfd1a7072" />
+
 
 ---
 Footnote names can be numbers or words (`[^1]`, `[^smith2024]`, `[^注]`), but they **can't contain spaces, tabs, backticks, brackets, or `#`**: Obsidian can't render or find such footnotes, and the plugin refuses those characters.
